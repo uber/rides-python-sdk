@@ -54,7 +54,7 @@ REFRESH_TOKEN = 'xxx'
 REFRESHED_ACCESS_TOKEN = 'xxx'
 STATE_TOKEN = 'rides-sdk'
 
-REDIRECT_URL = 'https://uberapitester.com/api/v1/uber/oauth'
+REDIRECT_URL = 'https://example.com/api/v1/uber/oauth'
 
 SCOPES = {'profile', 'history'}
 CLIENT_CREDENTIALS_SCOPES = {'partner.referrals'}
