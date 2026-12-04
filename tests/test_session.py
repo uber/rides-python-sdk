@@ -39,7 +39,7 @@ SERVER_TOKEN = 'xxx'
 
 ACCESS_TOKEN = 'xxx'
 REFRESH_TOKEN = 'xxx'
-REDIRECT_URL = 'https://uberapitester.com/api/v1/uber/oauth'
+REDIRECT_URL = 'https://example.com/api/v1/uber/oauth'
 
 EXPIRES_IN_SECONDS = 3000
 
